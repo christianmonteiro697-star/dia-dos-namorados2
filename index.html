@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Dia dos Namorados 💜</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f0f0f, #2a003f);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+  }
+
+  h1 {
+    color: #b266ff;
+    margin-top: 100px;
+    font-size: 42px;
+  }
+
+  p {
+    color: #d9b3ff;
+    font-size: 20px;
+    opacity: 1;
+    transition: opacity 1s ease;
+  }
+
+  button {
+    background-color: #8000ff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.8s ease;
+  }
+
+  button:hover {
+    background-color: #b266ff;
+  }
+
+  /* fade para mensagens */
+  .fade {
+    opacity: 0;
+    transition: opacity 1s ease;
+  }
+
+  .show {
+    opacity: 1;
+  }
+
+  /* Corações */
+  .heart {
+    position: absolute;
+    color: #b266ff;
+    font-size: 20px;
+    animation: subir linear forwards;
+    opacity: 0.8;
+  }
+
+  @keyframes subir {
+    0% {
+      transform: translateY(100vh);
+      opacity: 0.8;
+    }
+    100% {
+      transform: translateY(-10vh);
+      opacity: 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<h1>Feliz Dia dos Namorados ❤️</h1>
+
+<p id="mensagem" class="fade">
+  Tenho uma surpresinha pra voceee
+</p>
+
+<button id="botao" onclick="mostrarMensagem()">
+  Clique aqui 💖
+</button>
+
+<!-- iframe quase invisível do YouTube -->
+<iframe
+  id="yt-audio"
+  width="1"
+  height="1"
+  src="https://www.youtube.com/embed/n1Hzf_is8tI?controls=0&loop=1&playlist=n1Hzf_is8tI"
+  frameborder="0"
+  allow="autoplay; encrypted-media">
+</iframe>
+
+<script>
+window.onload = function() {
+  function criarCoracao() {
+    const coracao = document.createElement("div");
+    coracao.classList.add("heart");
+    coracao.innerHTML = "💜";
+
+    coracao.style.left = Math.random() * 100 + "vw";
+    coracao.style.fontSize = Math.random() * 25 + 15 + "px";
+
+    const duracao = Math.random() * 3 + 3;
+    coracao.style.animationDuration = duracao + "s";
+
+    coracao.style.opacity = Math.random() * 0.5 + 0.5;
+
+    document.body.appendChild(coracao);
+
+    setTimeout(() => coracao.remove(), duracao * 1000);
+  }
+
+  setInterval(criarCoracao, 200);
+};
+
+function mostrarMensagem() {
+  const botao = document.getElementById("botao");
+  const mensagem = document.getElementById("mensagem");
+  const ytAudio = document.getElementById("yt-audio");
+
+  // botão some suavemente
+  botao.style.transform = "scale(0)";
+  botao.style.opacity = "0";
+
+  // atualiza a mensagem final com fade
+  setTimeout(() => {
+    mensagem.innerHTML = "feliz dia dos namorados minha vidaaaaaa 💜 esse foi so um prototipo futuramente vou fazer algo muitooo mais bonito pra você eu te amo muitãooooo mais do que tudoooooooo infinitoosssssss porcentosssss moooo";
+    mensagem.classList.add("show");
+  }, 500);
+
+  // inicia música do YouTube
+  ytAudio.src += "&autoplay=1";
+}
+</script>
+
+</body>
+</html>
