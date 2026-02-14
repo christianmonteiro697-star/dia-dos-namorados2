@@ -20,12 +20,19 @@
     font-size: 42px;
   }
 
-  p {
-    color: #d9b3ff;
-    font-size: 20px;
-    opacity: 1;
-    transition: opacity 1s ease;
-  }
+    p {
+  color: #d9b3ff;
+  font-size: 20px;
+  opacity: 1;
+  transition: opacity 1s ease;
+
+  max-width: 800px;
+  margin: 20px auto;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+  
 
   button {
     background-color: #8000ff;
@@ -75,7 +82,7 @@
 </head>
 <body>
 
-<h1>Feliz Dia dos Namorados ❤️</h1>
+<h1>Feliz Dia dos Namorados Minha Vidaaaa ❤️</h1>
 
 <p id="mensagem" class="fade">
   Tenho uma surpresinha pra voceee
@@ -129,9 +136,19 @@ function mostrarMensagem() {
 
   // atualiza a mensagem final com fade
   setTimeout(() => {
-    mensagem.innerHTML = "feliz dia dos namorados minha vidaaaaaa 💜 esse foi so um prototipo futuramente vou fazer algo muitooo mais bonito pra você eu te amo muitãooooo mais do que tudoooooooo infinitoosssssss porcentosssss moooo";
-    mensagem.classList.add("show");
-  }, 500);
+  mensagem.innerHTML = `feliz dia dos namorados minha vidaaaaaa 💜 
+antes de tudo só deixando claro kkkk que esse é um protótipo futuramente eu vou fazer um muito mais bonito e detalhado pra você meu amor...
+Eu so queria dizer o quão incrivel foi pra mim esse tempo que você ficou aqui comigo mesmo que tenha sido pouquinho tempo valeu muito a pena te ver dnv e ficar AGARRADOOO com você kkkkk
+eu tenho muitas coisas pra te dizer desde da ultima vez que eu te vi mas sinceramente quando eu penso em escrever eu travo crio uma frase e fico horas pensando o pq eu não consigo escrever tão bem como antes 
+não é questão de inspiração musica nem nada eu só olho e simplesmente parece que eu não tenho nem mais oque dizer. eu ja chorei muitas vezes por isso e me cobrei muitas vezes tambem eu achei que tinha sla um tipo
+"dom" mas não, não sei oq eu tinha eu só pegava e escrevia oque eu tava pensando e sentindo e se algo estivesse ruim eu falava em forma de texto mas eu só não consigo mais provavelmente por culpa minha ou sla.
+eu fiz dezenas de rascunhos mandei ate uns pra shelsia pra ela ver e ela sempre dizia que tava bom mas eu sentia que sempre faltava alguma coisa não sei necessariamente oq poderia ser eu só sla mas deixa de falar de mim isso 
+ta parecendo mais uma nota de esclarecimento do que uma "cartinha" de dia dos namorados kkkk eu so queria te dizer meio que o de sempre kkkk. eu queria muito estar ai com você principalmente nessas datas
+comemorando e me divertindo com você, espero que seja a penultima vez que a gnt comemora de longe que ano que vem eu estou ai bem do seu ladinho a apenas 1 trem ou carro de distancia kkkk vou poder 
+te ver sempre que eu quiser e poder te entregar pessoalmente todas as cartinhas presentes e tudo que eu fazer pra você e vou principalmente poder cuidar de você de pertinho e não me sentir impotente 
+pela distancia desgraçada que eu to vou finalmente poder te tratar como uma verdadeira princesa e trabalhar muito pra gnt ficar na nossa casinha rapido eu te amo meu amorrrrrr ...vou fazer mais cartinhas...`;
+  mensagem.classList.add("show");
+}, 500);
 
   // inicia música do YouTube
   ytAudio.src += "&autoplay=1";
